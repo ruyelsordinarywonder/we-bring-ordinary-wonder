@@ -1,14 +1,19 @@
-"members": [
-  {
-    "id": "ordinary-wonder",
-    "name": "Ordinary Wonder",
-    "url": "https://ruyels.blogspot.com/",
-    "status": "active"
-  },
-  {
-    "id": "test-blog",
-    "name": "The Little Test Blog",
-    "url": "https://example.com/",
-    "status": "active"
-  }
-]
+
+{
+  "name": "We-bring Ordinary Wonder",
+  "version": 1,
+  "members": [
+    {
+      "id": "ordinary-wonder",
+      "name": "Ordinary Wonder",
+      "url": "https://ruyels.blogspot.com/",
+      "status": "active"
+    },
+    {
+      "id": "test-blog",
+      "name": "The Little Test Blog",
+      "url": "https://example.com/",
+      "status": "active"
+    }
+  ]
+}
