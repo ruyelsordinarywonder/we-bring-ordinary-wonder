@@ -1,43 +1,699 @@
 
-<p>
-  Membership is curated with care. If you'd like to become
-  part of We-bring Ordinary Wonder, we'd love to hear from you.
-  Please complete the application below.
-</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f4efe4">
+  <meta name="description" content="We-bring Ordinary Wonder is an independent webring for personal blogs, creative journals, and thoughtfully tended corners of the internet.">
 
-<p>
-  <a href="https://docs.google.com/forms/d/e/1FAIpQLSfkh0joojneZ7sdYzxf1nq6wl2ociFQw1AStzkR4mvw7BluIg/viewform?usp=dialog"
-     target="_blank"
-     rel="noopener noreferrer">
-    Apply to Join the Ring →
-  </a>
-</p>
+  <title>We-bring Ordinary Wonder — An Independent Webring</title>
 
-<div class="application-note">
-  <h3>After Applying</h3>
+  <style>
+    :root {
+      --paper: #f4efe4;
+      --paper-dark: #e9e0d1;
+      --ink: #493d31;
+      --muted: #817667;
+      --olive: #788064;
+      --olive-dark: #596247;
+      --ochre: #a58a5e;
+      --line: #d6cbb9;
+      --white: #faf7f0;
+    }
 
-  <p>
-    Once you've submitted your application, please install
-    the We-bring Ordinary Wonder navigation widget on your
-    website. This is a required part of membership.
-  </p>
+    * {
+      box-sizing: border-box;
+    }
 
-  <p>
-    You can find the installation code and instructions
-    in the Member Badge section of this page. Copy the
-    code provided there and add it to an HTML gadget or
-    suitable custom HTML area on your website.
-  </p>
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 30px;
+    }
 
-  <p>
-    Once your application has been reviewed and your
-    widget installation has been confirmed, your website
-    will be added to the directory.
-  </p>
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.75;
+    }
 
-  <p>
-    <em>Please note: submitting an application alone does
-    not guarantee a place in the directory. Both application
-    approval and widget installation are required.</em>
-  </p>
-</div>
+    a {
+      color: var(--olive-dark);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 4px;
+    }
+
+    a:hover {
+      color: var(--ochre);
+    }
+
+    .page {
+      max-width: 1080px;
+      width: calc(100% - 48px);
+      margin: 0 auto;
+    }
+
+    .top-note {
+      text-align: center;
+      padding: 15px 10px;
+      border-bottom: 1px solid var(--line);
+      color: var(--muted);
+      font-family: Arial, sans-serif;
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    header {
+      padding: 48px 0 24px;
+      text-align: center;
+    }
+
+    .ornament {
+      color: var(--olive);
+      font-size: 23px;
+      letter-spacing: 9px;
+      margin-bottom: 12px;
+    }
+
+    .site-title {
+      margin: 0;
+      font-size: clamp(36px, 7vw, 66px);
+      font-weight: normal;
+      letter-spacing: -2px;
+      line-height: 1.1;
+    }
+
+    .site-subtitle {
+      margin: 15px 0 0;
+      color: var(--muted);
+      font-style: italic;
+      font-size: 17px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px 32px;
+      padding: 18px 10px;
+      margin-top: 28px;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      font-family: Arial, sans-serif;
+      font-size: 10px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    nav a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      color: var(--olive);
+    }
+
+    .hero {
+      padding: 68px 20px 62px;
+      text-align: center;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .eyebrow {
+      color: var(--olive);
+      font-family: Arial, sans-serif;
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .hero h2 {
+      max-width: 740px;
+      margin: 20px auto;
+      font-size: clamp(32px, 5vw, 52px);
+      font-weight: normal;
+      line-height: 1.2;
+    }
+
+    .hero p {
+      max-width: 610px;
+      margin: 18px auto;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .hero-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 32px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 11px 23px;
+      border: 1px solid var(--olive);
+      background: var(--olive);
+      color: var(--white);
+      font-family: Arial, sans-serif;
+      font-size: 10px;
+      letter-spacing: 1.5px;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+
+    .button:hover {
+      background: var(--olive-dark);
+      color: white;
+    }
+
+    .button-outline {
+      background: transparent;
+      color: var(--olive-dark);
+    }
+
+    .button-outline:hover {
+      background: var(--olive);
+      color: white;
+    }
+
+    section {
+      padding: 65px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 34px;
+    }
+
+    .section-heading h2 {
+      margin: 8px 0;
+      font-size: 35px;
+      font-weight: normal;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-style: italic;
+      font-size: 15px;
+    }
+
+    .journal-note {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 35px 40px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      outline: 1px solid var(--line);
+      outline-offset: 5px;
+    }
+
+    .journal-note p {
+      margin-top: 0;
+    }
+
+    .journal-note p:last-child {
+      margin-bottom: 0;
+    }
+
+    .directory-intro {
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 28px;
+    }
+
+    .member-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 15px;
+    }
+
+    .member-card {
+      padding: 22px 24px;
+      background: var(--white);
+      border: 1px solid var(--line);
+    }
+
+    .member-number {
+      color: var(--ochre);
+      font-family: Arial, sans-serif;
+      font-size: 10px;
+      letter-spacing: 1px;
+    }
+
+    .member-card h3 {
+      margin: 8px 0 4px;
+      font-size: 23px;
+      font-weight: normal;
+    }
+
+    .member-card p {
+      margin: 5px 0 12px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .member-card a {
+      font-size: 13px;
+    }
+
+    .empty-message {
+      grid-column: 1 / -1;
+      padding: 30px;
+      text-align: center;
+      border: 1px dashed var(--line);
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    .about-content {
+      max-width: 720px;
+      margin: 0 auto;
+      font-size: 16px;
+    }
+
+    .about-content p {
+      margin-bottom: 20px;
+    }
+
+    .pullquote {
+      margin: 34px 0;
+      padding: 20px 25px;
+      border-left: 2px solid var(--olive);
+      color: var(--olive-dark);
+      font-size: 24px;
+      font-style: italic;
+      line-height: 1.45;
+    }
+
+    .guidelines {
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 0;
+      list-style: none;
+    }
+
+    .guidelines li {
+      position: relative;
+      padding: 13px 10px 13px 30px;
+      border-bottom: 1px dotted var(--line);
+    }
+
+    .guidelines li::before {
+      content: "✳";
+      position: absolute;
+      left: 3px;
+      color: var(--olive);
+    }
+
+    .badge-sample {
+      max-width: 340px;
+      margin: 30px auto;
+      padding: 22px;
+      text-align: center;
+      background: var(--white);
+      border: 1px dashed var(--olive);
+    }
+
+    .badge-sample strong {
+      display: block;
+      font-size: 21px;
+      font-weight: normal;
+    }
+
+    .badge-sample span {
+      display: block;
+      margin-top: 5px;
+      color: var(--muted);
+      font-family: Arial, sans-serif;
+      font-size: 10px;
+      letter-spacing: 1px;
+    }
+
+    .code-note {
+      max-width: 650px;
+      margin: 20px auto 0;
+      padding: 18px;
+      background: var(--paper-dark);
+      overflow-wrap: anywhere;
+    }
+
+    .code-note pre {
+      margin: 0;
+      white-space: pre-wrap;
+      font-size: 12px;
+      line-height: 1.6;
+    }
+
+    .closing {
+      padding: 55px 20px;
+      text-align: center;
+    }
+
+    .closing p {
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    footer {
+      padding: 25px 10px 35px;
+      border-top: 1px solid var(--line);
+      text-align: center;
+      color: var(--muted);
+      font-family: Arial, sans-serif;
+      font-size: 10px;
+      letter-spacing: 1px;
+    }
+
+    footer a {
+      color: var(--olive-dark);
+    }
+
+    @media (max-width: 650px) {
+      .page {
+        width: calc(100% - 30px);
+      }
+
+      header {
+        padding-top: 35px;
+      }
+
+      nav {
+        gap: 12px 18px;
+      }
+
+      .hero {
+        padding: 50px 8px;
+      }
+
+      section {
+        padding: 48px 0;
+      }
+
+      .member-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .journal-note {
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="top-note">
+    An independent web project · Est. 2026
+  </div>
+
+  <div class="page">
+
+    <header>
+      <div class="ornament">✳ ❧ ✳</div>
+      <h1 class="site-title">We-bring Ordinary Wonder</h1>
+      <p class="site-subtitle">
+        A little circle of independent places on the internet.
+      </p>
+
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#directory">Directory</a>
+        <a href="#about">About</a>
+        <a href="#join">Join the Ring</a>
+        <a href="#badge">Member Badge</a>
+      </nav>
+    </header>
+
+    <main>
+
+      <div class="hero" id="home">
+        <div class="eyebrow">A gathering of independent websites</div>
+
+        <h2>The internet is a place to wander.</h2>
+
+        <p>
+          A collection of personal blogs, creative journals,
+          and thoughtfully tended corners of the web.
+          A small circle for those who still enjoy discovering
+          the worlds that other people make.
+        </p>
+
+        <div class="hero-links">
+          <a class="button" href="#directory">Explore the Directory</a>
+          <a class="button button-outline" href="#join">Join the Circle</a>
+        </div>
+      </div>
+
+      <section id="directory">
+        <div class="section-heading">
+          <div class="eyebrow">The collection</div>
+          <h2>The Directory</h2>
+          <p>Independent places, gathered in one little circle.</p>
+        </div>
+
+        <p class="directory-intro">
+          Browse the websites that make up We-bring Ordinary Wonder.
+        </p>
+
+        <div class="member-grid" id="member-list">
+          <div class="empty-message">
+            Gathering the members of the circle...
+          </div>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="section-heading">
+          <div class="eyebrow">A note on the project</div>
+          <h2>About the Webring</h2>
+          <p>A little corner of the independent internet.</p>
+        </div>
+
+        <div class="about-content">
+          <p>
+            There is something lovely about finding a website
+            by accident. Following a link from one person's
+            little corner of the internet to another, discovering
+            a new writer, a collection of photographs, a creative
+            project, or a life entirely different from your own.
+          </p>
+
+          <p>
+            We-bring Ordinary Wonder is a small effort to keep
+            that kind of wandering alive.
+          </p>
+
+          <div class="pullquote">
+            Not everything needs to be optimized, monetized,
+            or made for an audience. Some things can simply
+            exist because someone cared enough to make them.
+          </div>
+
+          <p>
+            This webring brings together independent blogs,
+            personal websites, creative journals, and other
+            thoughtfully made spaces. It is a place for people
+            who enjoy writing, collecting, making, documenting,
+            learning, and sharing a little of their world.
+          </p>
+
+          <p>
+            Membership is curated with care. We hope to create
+            a welcoming collection of websites that value
+            individuality, creativity, and the simple pleasure
+            of making something of one's own.
+          </p>
+
+          <p>
+            A small circle, always growing.
+          </p>
+        </div>
+      </section>
+
+      <section id="join">
+        <div class="section-heading">
+          <div class="eyebrow">Become a member</div>
+          <h2>Join the Circle</h2>
+          <p>There is room for another little corner of the web.</p>
+        </div>
+
+        <div class="about-content">
+          <p>
+            We welcome independent bloggers, personal website
+            owners, writers, artists, and creative people who
+            enjoy having a little place of their own on the
+            internet.
+          </p>
+
+          <p>
+            We are interested in the person and thought behind
+            a website, not the size of its audience.
+          </p>
+
+          <p><strong>Our membership guidelines:</strong></p>
+
+          <ul class="guidelines">
+            <li>You should own and maintain an independent website or blog.</li>
+            <li>Your website should have original content or a clear creative purpose.</li>
+            <li>Personal blogs, writing spaces, art portfolios, and creative journals are welcome.</li>
+            <li>Your website should be publicly accessible and reasonably maintained.</li>
+            <li>Members agree to display the webring navigation on their website.</li>
+            <li>Websites containing illegal, hateful, or harmful content will not be accepted.</li>
+          </ul>
+
+          <p style="margin-top:30px;">
+            Membership is currently reviewed individually.
+            To express interest, visit Ordinary Wonder and
+            get in touch through its contact page.
+          </p>
+
+          <p>
+            Please include your blog name, website address,
+            and a few words about the space you've created.
+          </p>
+
+          <div style="text-align:center; margin-top:25px;">
+            <a class="button" href="https://ruyels.blogspot.com/">
+              Visit Ordinary Wonder
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="badge">
+        <div class="section-heading">
+          <div class="eyebrow">For participating websites</div>
+          <h2>The Member Badge</h2>
+          <p>A little mark of membership.</p>
+        </div>
+
+        <p class="directory-intro">
+          Members are invited to display the webring on their
+          own websites so visitors can wander from one member
+          to another.
+        </p>
+
+        <div class="badge-sample">
+          <strong>We-bring Ordinary Wonder</strong>
+          <span>A LITTLE CIRCLE OF INDEPENDENT WEBSITES</span>
+          <span>✳ EST. 2026 ✳</span>
+        </div>
+
+        <div class="about-content">
+          <p>
+            The navigation widget can be installed on Blogger
+            or another website that supports custom HTML.
+          </p>
+        </div>
+
+        <div class="code-note">
+          <pre>&lt;div data-webring&gt;&lt;/div&gt;
+
+&lt;script
+  src="https://ruyelsordinarywonder.github.io/we-bring-ordinary-wonder/webring.js"
+  defer&gt;
+&lt;/script&gt;</pre>
+        </div>
+
+        <p class="directory-intro" style="margin-top:20px;">
+          Copy the code above and add it to an HTML gadget
+          or suitable custom HTML area on your website.
+        </p>
+      </section>
+
+      <div class="closing">
+        <div class="ornament">✳ ❧ ✳</div>
+        <h2 style="font-weight:normal; font-size:30px;">
+          Thank you for wandering.
+        </h2>
+        <p>
+          The best discoveries are often made along the way.
+        </p>
+      </div>
+
+    </main>
+
+    <footer>
+      <p>WE-BRING ORDINARY WONDER · AN INDEPENDENT WEB PROJECT</p>
+      <p>
+        A project by
+        <a href="https://ruyels.blogspot.com/">Ordinary Wonder Co.</a>
+      </p>
+      <p>Made with care, for the love of the independent web.</p>
+    </footer>
+
+  </div>
+
+  <script>
+    async function loadMembers() {
+      const list = document.getElementById("member-list");
+
+      try {
+        const response = await fetch(
+          "./members.json?v=" + Date.now(),
+          { cache: "no-store" }
+        );
+
+        if (!response.ok) {
+          throw new Error("Could not load the member list.");
+        }
+
+        const data = await response.json();
+
+        const members = (data.members || []).filter(
+          member => member.status === "active"
+        );
+
+        list.innerHTML = "";
+
+        if (members.length === 0) {
+          list.innerHTML =
+            '<div class="empty-message">The circle is taking shape. More blogs coming soon.</div>';
+          return;
+        }
+
+        members.forEach((member, index) => {
+          const card = document.createElement("article");
+          card.className = "member-card";
+
+          const number = document.createElement("div");
+          number.className = "member-number";
+          number.textContent =
+            "MEMBER No. " + String(index + 1).padStart(2, "0");
+
+          const title = document.createElement("h3");
+          title.textContent = member.name;
+
+          const note = document.createElement("p");
+          note.textContent = "An independent corner of the internet.";
+
+          const link = document.createElement("a");
+          link.href = member.url;
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+          link.textContent = "Visit website →";
+
+          card.append(number, title, note, link);
+          list.appendChild(card);
+        });
+
+      } catch (error) {
+        list.innerHTML =
+          '<div class="empty-message">The directory is resting for a moment. Please try again shortly.</div>';
+        console.error(error);
+      }
+    }
+
+    loadMembers();
+  </script>
+
+</body>
+</html>
