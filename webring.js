@@ -8,7 +8,10 @@
 
   if (!widgets.length) return;
 
-  // Vintage visual styling
+  /* =====================================
+     ORDINARY WONDER BOOKPLATE DESIGN
+  ===================================== */
+
   if (!document.getElementById("ordinary-wonder-ring-style")) {
     const style = document.createElement("style");
 
@@ -16,80 +19,235 @@
 
     style.textContent = `
       .ow-webring {
-        font-family: Georgia, "Times New Roman", serif;
-        color: #49463e;
-        background: #f8f6f0;
-        border: 1px dashed #bdb6a6;
-        padding: 13px 15px;
-        max-width: 340px;
-        width: 100%;
-        text-align: center;
-        margin: 12px auto;
-        box-sizing: border-box;
+        font-family: Georgia, "Times New Roman", serif !important;
+        color: #493d31 !important;
+        background:
+          radial-gradient(ellipse at center, #fbf8f0 0%, #f1eadb 100%) !important;
+        border: 3px double #8d795c !important;
+        outline: 1px solid #c9b99d !important;
+        outline-offset: -8px !important;
+        padding: 21px 19px 17px !important;
+        max-width: 360px !important;
+        width: 100% !important;
+        text-align: center !important;
+        margin: 18px auto !important;
+        box-sizing: border-box !important;
+        box-shadow: 0 3px 12px rgba(73, 61, 49, 0.10) !important;
+        position: relative !important;
+        line-height: 1.5 !important;
+      }
+
+      .ow-webring-engraving {
+        display: block !important;
+        width: 100% !important;
+        max-width: 190px !important;
+        height: 58px !important;
+        margin: 0 auto 9px !important;
+        color: #788064 !important;
+      }
+
+      .ow-webring-engraving svg {
+        display: block !important;
+        width: 100% !important;
+        height: 100% !important;
+        overflow: visible !important;
       }
 
       .ow-webring-title {
-        font-size: 16px;
-        font-weight: normal;
-        letter-spacing: .04em;
-        margin-bottom: 5px;
+        font-family: Georgia, "Times New Roman", serif !important;
+        color: #493d31 !important;
+        font-size: 19px !important;
+        font-weight: normal !important;
+        letter-spacing: .015em !important;
+        line-height: 1.25 !important;
+        margin: 0 0 7px !important;
       }
 
       .ow-webring-subtitle {
-        font-size: 11px;
-        font-style: italic;
-        line-height: 1.5;
-        margin-bottom: 13px;
-        color: #817a6c;
+        font-family: Georgia, "Times New Roman", serif !important;
+        color: #788064 !important;
+        font-size: 9px !important;
+        font-style: normal !important;
+        letter-spacing: 1.5px !important;
+        line-height: 1.7 !important;
+        text-transform: uppercase !important;
+        margin: 0 0 14px !important;
+      }
+
+      .ow-webring-divider {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        gap: 10px !important;
+        color: #a58a5e !important;
+        margin: 10px 0 14px !important;
+        font-size: 13px !important;
+      }
+
+      .ow-webring-divider::before,
+      .ow-webring-divider::after {
+        content: "" !important;
+        display: block !important;
+        width: 43px !important;
+        border-top: 1px solid #c9b99d !important;
       }
 
       .ow-webring-nav {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        gap: 9px;
-        flex-wrap: wrap;
-        font-size: 11px;
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+        gap: 7px !important;
+        flex-wrap: wrap !important;
+        font-family: Arial, sans-serif !important;
+        font-size: 9px !important;
+        letter-spacing: .8px !important;
+        text-transform: uppercase !important;
       }
 
       .ow-webring a,
       .ow-webring button {
-        color: #625e50;
-        text-decoration: underline;
-        text-decoration-style: dotted;
-        text-underline-offset: 3px;
-        font: inherit;
-        cursor: pointer;
+        display: inline-block !important;
+        color: #596247 !important;
+        background: #e9e3d5 !important;
+        border: 1px solid #c9b99d !important;
+        border-radius: 2px !important;
+        padding: 7px 9px !important;
+        font-family: Arial, sans-serif !important;
+        font-size: 9px !important;
+        font-weight: normal !important;
+        letter-spacing: .5px !important;
+        text-decoration: none !important;
+        text-transform: uppercase !important;
+        cursor: pointer !important;
+        line-height: 1.3 !important;
+        box-shadow: none !important;
       }
 
       .ow-webring a:hover,
       .ow-webring button:hover {
-        color: #8b785c;
-        text-decoration-style: solid;
+        color: #fff !important;
+        background: #788064 !important;
+        border-color: #788064 !important;
+        text-decoration: none !important;
       }
 
       .ow-webring button {
-        background: none;
-        border: none;
-        padding: 0;
-      }
-
-      .ow-webring-footer {
-        font-size: 9px;
-        letter-spacing: .03em;
-        margin-top: 13px;
-        color: #999180;
+        appearance: none !important;
+        -webkit-appearance: none !important;
       }
 
       .ow-webring-status {
-        font-size: 11px;
-        font-style: italic;
-        color: #817a6c;
+        display: block !important;
+        max-width: 250px !important;
+        margin: 0 auto !important;
+        color: #817667 !important;
+        font-family: Georgia, "Times New Roman", serif !important;
+        font-size: 12px !important;
+        font-style: italic !important;
+        line-height: 1.6 !important;
+      }
+
+      .ow-webring-footer {
+        color: #817667 !important;
+        font-family: Georgia, "Times New Roman", serif !important;
+        font-size: 10px !important;
+        font-style: italic !important;
+        letter-spacing: .2px !important;
+        margin-top: 15px !important;
+      }
+
+      @media (max-width: 400px) {
+        .ow-webring {
+          padding: 19px 15px 15px !important;
+        }
+
+        .ow-webring-title {
+          font-size: 17px !important;
+        }
+
+        .ow-webring-nav {
+          gap: 5px !important;
+        }
+
+        .ow-webring a,
+        .ow-webring button {
+          padding: 7px 7px !important;
+        }
       }
     `;
 
     document.head.appendChild(style);
   }
+
+  /* =====================================
+     BOTANICAL BOOKPLATE ILLUSTRATION
+  ===================================== */
+
+  function makeIllustration() {
+    const illustration = document.createElement("div");
+    illustration.className = "ow-webring-engraving";
+    illustration.setAttribute("aria-hidden", "true");
+
+    illustration.innerHTML = `
+      <svg viewBox="0 0 240 74"
+           xmlns="http://www.w3.org/2000/svg"
+           fill="none"
+           stroke="currentColor"
+           stroke-width="1.15"
+           stroke-linecap="round"
+           stroke-linejoin="round">
+
+        <!-- Central flowering stem -->
+        <path d="M120 65 C119 48 120 31 120 12"/>
+
+        <!-- Central flower -->
+        <path d="M120 23
+          C113 17 108 21 112 27
+          C105 29 108 36 115 34
+          C115 41 123 41 124 34
+          C132 36 135 29 128 27
+          C132 21 126 17 120 23Z"/>
+
+        <circle cx="120" cy="29" r="2.2"/>
+
+        <!-- Left branch -->
+        <path d="M119 59 C102 51 83 43 64 23"/>
+        <path d="M99 48 C92 39 83 39 81 43 C84 51 93 53 99 48Z"/>
+        <path d="M85 39 C82 29 73 27 69 31 C73 39 78 42 85 39Z"/>
+        <path d="M70 27 C62 20 55 22 54 28 C60 34 66 34 70 27Z"/>
+        <path d="M102 51 C104 41 112 39 116 44 C113 51 108 54 102 51Z"/>
+
+        <!-- Right branch -->
+        <path d="M121 59 C138 51 157 43 176 23"/>
+        <path d="M141 48 C148 39 157 39 159 43 C156 51 147 53 141 48Z"/>
+        <path d="M155 39 C158 29 167 27 171 31 C167 39 162 42 155 39Z"/>
+        <path d="M170 27 C178 20 185 22 186 28 C180 34 174 34 170 27Z"/>
+        <path d="M138 51 C136 41 128 39 124 44 C127 51 132 54 138 51Z"/>
+
+        <!-- Lower leaves -->
+        <path d="M119 63 C109 57 103 59 103 65 C110 68 116 67 119 63Z"/>
+        <path d="M121 63 C131 57 137 59 137 65 C130 68 124 67 121 63Z"/>
+
+        <!-- Decorative side flourishes -->
+        <path d="M42 58 C53 58 59 54 64 47"/>
+        <path d="M198 58 C187 58 181 54 176 47"/>
+        <path d="M48 58 C44 52 39 52 37 56 C40 60 44 61 48 58Z"/>
+        <path d="M192 58 C196 52 201 52 203 56 C200 60 196 61 192 58Z"/>
+
+        <!-- Small botanical dots -->
+        <circle cx="28" cy="61" r="1.2"/>
+        <circle cx="212" cy="61" r="1.2"/>
+        <circle cx="120" cy="8" r="1.4"/>
+
+      </svg>
+    `;
+
+    return illustration;
+  }
+
+  /* =====================================
+     NAVIGATION HELPERS
+  ===================================== */
 
   function makeLink(label, url) {
     const link = document.createElement("a");
@@ -106,9 +264,15 @@
     return button;
   }
 
+  /* =====================================
+     RENDER THE WIDGET
+  ===================================== */
+
   function render(widget, members, ringName) {
     widget.classList.add("ow-webring");
     widget.replaceChildren();
+
+    const illustration = makeIllustration();
 
     const title = document.createElement("div");
     title.className = "ow-webring-title";
@@ -117,9 +281,18 @@
     const subtitle = document.createElement("div");
     subtitle.className = "ow-webring-subtitle";
     subtitle.textContent =
-      "A little circle of independent places on the internet.";
+      "A little circle of independent websites";
 
-    widget.append(title, subtitle);
+    const divider = document.createElement("div");
+    divider.className = "ow-webring-divider";
+    divider.textContent = "✳";
+
+    widget.append(
+      illustration,
+      title,
+      subtitle,
+      divider
+    );
 
     const currentHost = window.location.hostname
       .replace(/^www\./, "");
@@ -158,6 +331,7 @@
 
       const random = () => {
         const choices = members.filter((_, i) => i !== index);
+
         const selected = choices[
           Math.floor(Math.random() * choices.length)
         ];
@@ -167,9 +341,7 @@
 
       nav.append(
         makeLink("← Previous", previous.url),
-        document.createTextNode(" · "),
-        makeButton("Random", random),
-        document.createTextNode(" · "),
+        makeButton("✳ Random", random),
         makeLink("Next →", next.url)
       );
     }
@@ -184,7 +356,10 @@
     widget.append(footer);
   }
 
-  // Load approved members
+  /* =====================================
+     LOAD APPROVED MEMBERS
+  ===================================== */
+
   try {
     const response = await fetch(directoryURL.href, {
       cache: "no-cache"
