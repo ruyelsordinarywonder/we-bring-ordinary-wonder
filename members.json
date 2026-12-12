@@ -1,3 +1,4 @@
+
 {
   "name": "We-bring Ordinary Wonder",
   "version": 1,
@@ -7,14 +8,13 @@
       "name": "Ordinary Wonder",
       "url": "https://ruyels.blogspot.com/",
       "status": "active"
-    }
-  ]
-}
-,
+    },
     {
-      "id": "HoneyPlumFairie_Archives",
+      "id": "honeyplumfairie-archives",
       "name": "HoneyPlumFairie_Archives",
       "url": "https://honeyplumfairiearchives.blogspot.com/",
       "status": "active"
     }
-  
+  ]
+}
+
