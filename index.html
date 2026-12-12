@@ -313,6 +313,30 @@
       color: var(--olive);
     }
 
+    .application-note {
+      max-width: 700px;
+      margin: 45px auto 0;
+      padding: 30px 35px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--olive);
+    }
+
+    .application-note h3 {
+      margin: 0 0 15px;
+      font-size: 23px;
+      font-weight: normal;
+    }
+
+    .application-note p:last-child {
+      margin-bottom: 0;
+    }
+
+    .application-button {
+      text-align: center;
+      margin-top: 28px;
+    }
+
     .badge-sample {
       max-width: 340px;
       margin: 30px auto;
@@ -404,12 +428,15 @@
       .journal-note {
         padding: 25px;
       }
+
+      .application-note {
+        padding: 25px;
+      }
     }
   </style>
 </head>
 
 <body>
-
   <div class="top-note">
     An independent web project · Est. 2026
   </div>
@@ -418,7 +445,9 @@
 
     <header>
       <div class="ornament">✳ ❧ ✳</div>
+
       <h1 class="site-title">We-bring Ordinary Wonder</h1>
+
       <p class="site-subtitle">
         A little circle of independent places on the internet.
       </p>
@@ -434,6 +463,7 @@
 
     <main>
 
+      <!-- HOME -->
       <div class="hero" id="home">
         <div class="eyebrow">A gathering of independent websites</div>
 
@@ -452,6 +482,7 @@
         </div>
       </div>
 
+      <!-- DIRECTORY -->
       <section id="directory">
         <div class="section-heading">
           <div class="eyebrow">The collection</div>
@@ -470,6 +501,7 @@
         </div>
       </section>
 
+      <!-- ABOUT -->
       <section id="about">
         <div class="section-heading">
           <div class="eyebrow">A note on the project</div>
@@ -518,10 +550,11 @@
         </div>
       </section>
 
+      <!-- JOIN THE RING -->
       <section id="join">
         <div class="section-heading">
           <div class="eyebrow">Become a member</div>
-          <h2>Join the Circle</h2>
+          <h2>Join the Ring</h2>
           <p>There is room for another little corner of the web.</p>
         </div>
 
@@ -545,29 +578,64 @@
             <li>Your website should have original content or a clear creative purpose.</li>
             <li>Personal blogs, writing spaces, art portfolios, and creative journals are welcome.</li>
             <li>Your website should be publicly accessible and reasonably maintained.</li>
-            <li>Members agree to display the webring navigation on their website.</li>
+            <li>Members must install and display the webring navigation on their website to participate in the directory.</li>
             <li>Websites containing illegal, hateful, or harmful content will not be accepted.</li>
           </ul>
 
           <p style="margin-top:30px;">
-            Membership is currently reviewed individually.
-            To express interest, visit Ordinary Wonder and
-            get in touch through its contact page.
+            Membership is reviewed individually. If you'd like
+            to become part of We-bring Ordinary Wonder, we'd
+            love to hear from you. Please complete the application
+            below to introduce your website and request a place
+            in the directory.
           </p>
 
-          <p>
-            Please include your blog name, website address,
-            and a few words about the space you've created.
-          </p>
-
-          <div style="text-align:center; margin-top:25px;">
-            <a class="button" href="https://ruyels.blogspot.com/">
-              Visit Ordinary Wonder
+          <div class="application-button">
+            <a
+              class="button"
+              href="https://docs.google.com/forms/d/e/1FAIpQLSfkh0joojneZ7sdYzxf1nq6wl2ociFQw1AStzkR4mvw7BluIg/viewform?usp=dialog"
+              target="_blank"
+              rel="noopener noreferrer">
+              Apply to Join the Ring →
             </a>
+          </div>
+
+          <div class="application-note">
+            <h3>After Applying</h3>
+
+            <p>
+              Once you've submitted your application, please
+              install the We-bring Ordinary Wonder navigation
+              widget on your website. This is a required part
+              of membership.
+            </p>
+
+            <p>
+              You can find the installation code and instructions
+              in the Member Badge section of this page. Copy the
+              code provided there and add it to an HTML gadget
+              or suitable custom HTML area on your website.
+            </p>
+
+            <p>
+              Once your application has been reviewed and your
+              widget installation has been confirmed, your
+              website will be added to the directory.
+            </p>
+
+            <p>
+              <em>
+                Please note: submitting an application alone
+                does not guarantee a place in the directory.
+                Both application approval and widget installation
+                are required.
+              </em>
+            </p>
           </div>
         </div>
       </section>
 
+      <!-- MEMBER BADGE -->
       <section id="badge">
         <div class="section-heading">
           <div class="eyebrow">For participating websites</div>
@@ -609,11 +677,14 @@
         </p>
       </section>
 
+      <!-- CLOSING -->
       <div class="closing">
         <div class="ornament">✳ ❧ ✳</div>
+
         <h2 style="font-weight:normal; font-size:30px;">
           Thank you for wandering.
         </h2>
+
         <p>
           The best discoveries are often made along the way.
         </p>
@@ -623,15 +694,18 @@
 
     <footer>
       <p>WE-BRING ORDINARY WONDER · AN INDEPENDENT WEB PROJECT</p>
+
       <p>
         A project by
         <a href="https://ruyels.blogspot.com/">Ordinary Wonder Co.</a>
       </p>
+
       <p>Made with care, for the love of the independent web.</p>
     </footer>
 
   </div>
 
+  <!-- AUTOMATIC MEMBER DIRECTORY -->
   <script>
     async function loadMembers() {
       const list = document.getElementById("member-list");
@@ -688,6 +762,7 @@
       } catch (error) {
         list.innerHTML =
           '<div class="empty-message">The directory is resting for a moment. Please try again shortly.</div>';
+
         console.error(error);
       }
     }
