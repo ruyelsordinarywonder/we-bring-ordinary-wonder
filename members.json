@@ -14,7 +14,42 @@
       "name": "HoneyPlumFairie_Archives",
       "url": "https://honeyplumfairiearchives.blogspot.com/",
       "status": "active"
+    },
+    {
+      "id": "diary-of-a-startup-diva",
+      "name": "Diary Of A Startup Diva",
+      "url": "https://diaryofastartupdiva.blogspot.com/",
+      "status": "active"
+    },
+    {
+      "id": "my-girly-bug",
+      "name": "My Girly Bug",
+      "url": "https://mygirlybug.blogspot.com/",
+      "status": "pending"
+    },
+    {
+      "id": "la-vida-de-daniela",
+      "name": "La Vida de Daniela Diaries",
+      "url": "https://lavidadedanieladiaries.blogspot.com/",
+      "status": "pending"
+    },
+    {
+      "id": "a-nerdy-girls-secret-garden",
+      "name": "A Nerdy Girl's Secret Garden",
+      "url": "https://anerdygirlssecretgarden.blogspot.com/",
+      "status": "pending"
+    },
+    {
+      "id": "forever-overcast",
+      "name": "Forever Overcast",
+      "url": "https://foreverovercast.blogspot.com/",
+      "status": "pending"
+    },
+    {
+      "id": "wmmya",
+      "name": "WMMYA",
+      "url": "https://wmmya.blogspot.com/",
+      "status": "pending"
     }
   ]
 }
-
