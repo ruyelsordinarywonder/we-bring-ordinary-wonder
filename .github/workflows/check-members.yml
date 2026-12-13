@@ -1,0 +1,42 @@
+
+name: Check We-bring Membership
+
+on:
+  schedule:
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: membership-check
+  cancel-in-progress: false
+
+jobs:
+  check-members:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check member websites
+        run: python check_members.py
+
+      - name: Save membership changes
+        run: |
+          if git diff --quiet; then
+            echo "No membership changes to save."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add members.json widget_checks.json
+            git commit -m "Automatically update webring membership"
+            git push
+          fi
