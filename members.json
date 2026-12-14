@@ -107,3 +107,118 @@
     }
   ]
 }
+
+{
+  "name": "We-bring Ordinary Wonder",
+  "version": 1,
+  "members": [
+    {
+      "id": "ordinary-wonder",
+      "name": "Ordinary Wonder",
+      "url": "https://ruyels.blogspot.com/",
+      "status": "active"
+    },
+    {
+      "id": "honeyplumfairie-archives",
+      "name": "HoneyPlumFairie_Archives",
+      "url": "https://honeyplumfairiearchives.blogspot.com/",
+      "status": "active"
+    },
+    {
+      "id": "diary-of-a-startup-diva",
+      "name": "Diary Of A Startup Diva",
+      "url": "https://diaryofastartupdiva.blogspot.com/",
+      "status": "active"
+    },
+    {
+      "id": "my-girly-bug",
+      "name": "My Girly Bug",
+      "url": "https://mygirlybug.blogspot.com/",
+      "status": "pending"
+    },
+    {
+      "id": "la-vida-de-daniela",
+      "name": "La Vida de Daniela Diaries",
+      "url": "https://lavidadedanieladiaries.blogspot.com/",
+      "status": "active"
+    },
+    {
+      "id": "a-nerdy-girls-secret-garden",
+      "name": "A Nerdy Girl's Secret Garden",
+      "url": "https://anerdygirlssecretgarden.blogspot.com/",
+      "status": "active"
+    },
+    {
+      "id": "forever-overcast",
+      "name": "Forever Overcast",
+      "url": "https://foreverovercast.blogspot.com/",
+      "status": "active"
+    },
+    {
+      "id": "wmmya",
+      "name": "WMMYA",
+      "url": "https://wmmya.blogspot.com/",
+      "status": "pending"
+    },
+    {
+      "id": "en-folded",
+      "name": "En-folded",
+      "url": "https://en-folded.blogspot.com/",
+      "status": "active"
+    },
+    {
+      "id": "indra-ocean",
+      "name": "Indra Ocean",
+      "url": "https://indraocean.blogspot.com/",
+      "status": "pending"
+    },
+    {
+      "id": "keihas-notes",
+      "name": "Keiha's Notes",
+      "url": "https://keihasnotes.blogspot.com/",
+      "status": "active"
+    },
+    {
+      "id": "aliviagr",
+      "name": "Alivia",
+      "url": "https://aliviagr.blogspot.com/",
+      "status": "active"
+    },
+    {
+      "id": "my-stardust-diary",
+      "name": "My Stardust Diary",
+      "url": "https://mystardustdiary.blogspot.com/",
+      "status": "pending"
+    },
+    {
+      "id": "fangirls-club",
+      "name": "Fangirls Club",
+      "url": "https://fangirlsclub.blogspot.com/",
+      "status": "pending"
+    },
+    {
+      "id": "the-fawn-edit",
+      "name": "FAWN",
+      "url": "https://thefawnedit.blogspot.com/",
+      "status": "active"
+    },
+    {
+      "id": "finding-joyful-mornings",
+      "name": "Finding Joy",
+      "url": "https://findingjoyfulmornings.blogspot.com/",
+      "status": "pending"
+    },
+    {
+      "id": "cheesecakes-diary",
+      "name": "Cheesecake's diary",
+      "url": "https://mysecretdearvalentine.blogspot.com/",
+      "status": "pending"
+    },
+    {
+      "id": "diari-duna-anima-perduda",
+      "name": "Diari d'una ànima perduda",
+      "url": "https://diaridunanimaperduda.blogspot.com/",
+      "status": "active"
+    }
+  ]
+}
