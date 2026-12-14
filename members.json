@@ -1,4 +1,3 @@
-
 {
   "name": "We-bring Ordinary Wonder",
   "version": 1,
@@ -43,7 +42,7 @@
       "id": "forever-overcast",
       "name": "Forever Overcast",
       "url": "https://foreverovercast.blogspot.com/",
-      "status": "pending"
+      "status": "active"
     },
     {
       "id": "wmmya",
@@ -59,4 +58,3 @@
     }
   ]
 }
-
