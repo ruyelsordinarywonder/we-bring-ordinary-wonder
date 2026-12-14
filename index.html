@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,37 +5,43 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#f4efe4">
   <meta name="description" content="We-bring Ordinary Wonder is an independent webring for personal blogs, creative journals, and thoughtfully tended corners of the internet.">
-
   <title>We-bring Ordinary Wonder — An Independent Webring</title>
 
   <style>
     :root {
       --paper: #f4efe4;
-      --paper-dark: #e9e0d1;
+      --paper-deep: #e9dfcc;
+      --card: #fbf8f0;
       --ink: #493d31;
-      --muted: #817667;
+      --muted: #7f7568;
       --olive: #788064;
       --olive-dark: #596247;
+      --marigold: #e8bd55;
+      --butter: #f1dfaa;
       --ochre: #a58a5e;
+      --terracotta: #b96f50;
+      --blue: #8fa6ad;
       --line: #d6cbb9;
-      --white: #faf7f0;
+      --white: #fffdf7;
+      --shadow: 0 8px 24px rgba(73, 61, 49, .06);
     }
 
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
     html {
       scroll-behavior: smooth;
-      scroll-padding-top: 30px;
+      scroll-padding-top: 90px;
     }
 
     body {
       margin: 0;
-      background: var(--paper);
+      background:
+        radial-gradient(ellipse at 8% 12%, rgba(232,189,85,.10), transparent 26rem),
+        radial-gradient(ellipse at 92% 48%, rgba(143,166,173,.10), transparent 28rem),
+        var(--paper);
       color: var(--ink);
       font-family: Georgia, "Times New Roman", serif;
-      line-height: 1.75;
+      line-height: 1.7;
     }
 
     a {
@@ -44,535 +49,665 @@
       text-decoration-thickness: 1px;
       text-underline-offset: 4px;
     }
-
-    a:hover {
-      color: var(--ochre);
-    }
+    a:hover { color: var(--terracotta); }
 
     .page {
-      max-width: 1080px;
-      width: calc(100% - 48px);
+      width: min(1100px, calc(100% - 42px));
       margin: 0 auto;
     }
 
     .top-note {
+      padding: 10px 15px;
+      background: var(--olive-dark);
+      color: #f8f1df;
       text-align: center;
-      padding: 15px 10px;
-      border-bottom: 1px solid var(--line);
-      color: var(--muted);
-      font-family: Arial, sans-serif;
-      font-size: 10px;
+      font: 10px/1.5 Arial, sans-serif;
       letter-spacing: 2px;
       text-transform: uppercase;
     }
 
     header {
-      padding: 48px 0 24px;
+      padding: 42px 0 0;
       text-align: center;
     }
 
     .ornament {
-      color: var(--olive);
-      font-size: 23px;
+      color: var(--terracotta);
+      font-size: 22px;
       letter-spacing: 9px;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
     .site-title {
       margin: 0;
-      font-size: clamp(36px, 7vw, 66px);
+      font-size: clamp(35px, 6vw, 64px);
       font-weight: normal;
       letter-spacing: -2px;
-      line-height: 1.1;
+      line-height: 1.12;
     }
 
     .site-subtitle {
-      margin: 15px 0 0;
+      margin: 12px 0 26px;
       color: var(--muted);
+      font-size: 16px;
       font-style: italic;
-      font-size: 17px;
     }
 
     nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
       display: flex;
       justify-content: center;
       flex-wrap: wrap;
-      gap: 12px 32px;
-      padding: 18px 10px;
-      margin-top: 28px;
+      gap: 8px 27px;
+      padding: 14px 12px;
       border-top: 1px solid var(--line);
       border-bottom: 1px solid var(--line);
-      font-family: Arial, sans-serif;
-      font-size: 10px;
-      letter-spacing: 1.5px;
+      background: rgba(244,239,228,.96);
+      backdrop-filter: blur(8px);
+      font: 10px/1.5 Arial, sans-serif;
+      letter-spacing: 1.35px;
       text-transform: uppercase;
     }
 
     nav a {
       color: var(--ink);
       text-decoration: none;
+      padding: 3px 0;
     }
-
-    nav a:hover {
-      color: var(--olive);
-    }
+    nav a:hover { color: var(--terracotta); }
 
     .hero {
-      padding: 68px 20px 62px;
+      position: relative;
+      overflow: hidden;
+      margin: 28px 0 0;
+      padding: clamp(42px, 7vw, 76px) 25px;
       text-align: center;
-      border-bottom: 1px solid var(--line);
+      background: var(--butter);
+      border: 1px solid #dfc982;
     }
 
+    .hero::before, .hero::after {
+      position: absolute;
+      color: rgba(165,138,94,.55);
+      font-size: 54px;
+      line-height: 1;
+      pointer-events: none;
+    }
+    .hero::before { content: "✳"; top: 18px; left: 22px; }
+    .hero::after { content: "❧"; right: 22px; bottom: 14px; }
+
     .eyebrow {
-      color: var(--olive);
-      font-family: Arial, sans-serif;
-      font-size: 10px;
+      color: var(--olive-dark);
+      font: 10px/1.5 Arial, sans-serif;
       letter-spacing: 2px;
       text-transform: uppercase;
     }
 
     .hero h2 {
-      max-width: 740px;
-      margin: 20px auto;
-      font-size: clamp(32px, 5vw, 52px);
+      max-width: 760px;
+      margin: 16px auto 12px;
+      font-size: clamp(34px, 5.5vw, 55px);
       font-weight: normal;
-      line-height: 1.2;
+      line-height: 1.16;
     }
 
     .hero p {
-      max-width: 610px;
-      margin: 18px auto;
-      color: var(--muted);
-      font-size: 17px;
+      max-width: 650px;
+      margin: 14px auto;
+      color: #665b4d;
+      font-size: 16px;
     }
 
-    .hero-links {
+    .actions {
       display: flex;
       justify-content: center;
       flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 32px;
+      gap: 11px;
+      margin-top: 27px;
     }
 
     .button {
       display: inline-block;
-      padding: 11px 23px;
-      border: 1px solid var(--olive);
-      background: var(--olive);
+      padding: 11px 20px;
+      border: 1px solid var(--olive-dark);
+      background: var(--olive-dark);
       color: var(--white);
-      font-family: Arial, sans-serif;
-      font-size: 10px;
-      letter-spacing: 1.5px;
+      font: 10px/1.5 Arial, sans-serif;
+      letter-spacing: 1.25px;
       text-decoration: none;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: .18s ease;
+    }
+    .button:hover {
+      background: var(--terracotta);
+      border-color: var(--terracotta);
+      color: white;
+    }
+    .button-light {
+      background: transparent;
+      color: var(--olive-dark);
+      border-color: var(--olive-dark);
+    }
+    .button-light:hover { color: white; }
+
+    .quick-guide {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin: 18px 0 0;
+    }
+
+    .quick-card {
+      padding: 19px 18px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      text-align: center;
+    }
+    .quick-card:nth-child(2) { border-top: 3px solid var(--marigold); }
+    .quick-card:nth-child(1) { border-top: 3px solid var(--olive); }
+    .quick-card:nth-child(3) { border-top: 3px solid var(--terracotta); }
+
+    .quick-card .number {
+      display: block;
+      color: var(--ochre);
+      font: 10px Arial, sans-serif;
+      letter-spacing: 1.5px;
+    }
+    .quick-card h3 {
+      margin: 5px 0 3px;
+      font-size: 20px;
+      font-weight: normal;
+    }
+    .quick-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .quick-card a {
+      display: inline-block;
+      margin-top: 8px;
+      font: 10px Arial, sans-serif;
+      letter-spacing: 1px;
       text-transform: uppercase;
     }
 
-    .button:hover {
-      background: var(--olive-dark);
-      color: white;
-    }
-
-    .button-outline {
-      background: transparent;
-      color: var(--olive-dark);
-    }
-
-    .button-outline:hover {
-      background: var(--olive);
-      color: white;
-    }
-
     section {
-      padding: 65px 0;
+      padding: 66px 0;
       border-bottom: 1px solid var(--line);
     }
 
     .section-heading {
+      margin-bottom: 28px;
       text-align: center;
-      margin-bottom: 34px;
     }
-
     .section-heading h2 {
-      margin: 8px 0;
-      font-size: 35px;
+      margin: 7px 0 3px;
+      font-size: clamp(30px, 4vw, 39px);
       font-weight: normal;
     }
-
     .section-heading p {
+      margin: 0;
       color: var(--muted);
-      font-style: italic;
       font-size: 15px;
+      font-style: italic;
     }
 
-    .journal-note {
-      max-width: 700px;
-      margin: 0 auto;
-      padding: 35px 40px;
-      background: var(--white);
+    .section-kicker {
+      display: inline-block;
+      padding: 4px 10px;
+      background: var(--butter);
+      color: #6b542b;
+      font: 9px Arial, sans-serif;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+    }
+
+    .stats {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 0 auto 24px;
+    }
+    .stat {
+      min-width: 150px;
+      padding: 12px 20px;
+      background: var(--card);
       border: 1px solid var(--line);
-      outline: 1px solid var(--line);
-      outline-offset: 5px;
-    }
-
-    .journal-note p {
-      margin-top: 0;
-    }
-
-    .journal-note p:last-child {
-      margin-bottom: 0;
-    }
-
-    .directory-intro {
       text-align: center;
+    }
+    .stat strong {
+      display: block;
+      color: var(--terracotta);
+      font-size: 25px;
+      font-weight: normal;
+      line-height: 1.2;
+    }
+    .stat span {
       color: var(--muted);
-      font-size: 14px;
-      margin-bottom: 28px;
+      font: 9px Arial, sans-serif;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+    }
+
+    .directory-tools {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+      max-width: 850px;
+      margin: 0 auto 17px;
+    }
+    .directory-tools p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .search-wrap { width: min(310px, 100%); }
+    .search-wrap input {
+      width: 100%;
+      padding: 11px 13px;
+      border: 1px solid var(--line);
+      border-radius: 0;
+      background: var(--white);
+      color: var(--ink);
+      font: 13px Arial, sans-serif;
+    }
+    .search-wrap input:focus {
+      outline: 2px solid var(--marigold);
+      outline-offset: 2px;
     }
 
     .member-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 15px;
+      gap: 13px;
+      max-width: 850px;
+      margin: 0 auto;
     }
-
     .member-card {
-      padding: 22px 24px;
-      background: var(--white);
+      position: relative;
+      padding: 20px 22px 19px;
+      background: var(--card);
       border: 1px solid var(--line);
+      box-shadow: var(--shadow);
     }
+    .member-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 5px;
+      height: 100%;
+      background: var(--olive);
+    }
+    .member-card:nth-child(3n + 2)::before { background: var(--marigold); }
+    .member-card:nth-child(3n)::before { background: var(--terracotta); }
 
     .member-number {
       color: var(--ochre);
-      font-family: Arial, sans-serif;
-      font-size: 10px;
-      letter-spacing: 1px;
+      font: 9px Arial, sans-serif;
+      letter-spacing: 1.2px;
     }
-
     .member-card h3 {
-      margin: 8px 0 4px;
-      font-size: 23px;
+      margin: 5px 0 2px;
+      font-size: 22px;
       font-weight: normal;
+      overflow-wrap: anywhere;
     }
-
     .member-card p {
-      margin: 5px 0 12px;
+      margin: 3px 0 9px;
       color: var(--muted);
-      font-size: 13px;
+      font-size: 12px;
     }
-
     .member-card a {
-      font-size: 13px;
+      font: 11px Arial, sans-serif;
+      letter-spacing: .5px;
     }
 
     .empty-message {
       grid-column: 1 / -1;
-      padding: 30px;
-      text-align: center;
+      padding: 28px;
       border: 1px dashed var(--line);
       color: var(--muted);
+      text-align: center;
       font-style: italic;
     }
 
-    .about-content {
-      max-width: 720px;
+    .content-narrow {
+      max-width: 740px;
       margin: 0 auto;
-      font-size: 16px;
     }
+    .content-narrow p { margin: 0 0 17px; }
 
-    .about-content p {
-      margin-bottom: 20px;
+    .join-steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin: 28px 0;
     }
-
-    .pullquote {
-      margin: 34px 0;
-      padding: 20px 25px;
-      border-left: 2px solid var(--olive);
-      color: var(--olive-dark);
-      font-size: 24px;
-      font-style: italic;
-      line-height: 1.45;
+    .join-step {
+      padding: 19px 17px;
+      background: var(--card);
+      border: 1px solid var(--line);
+    }
+    .join-step .step-no {
+      display: inline-grid;
+      place-items: center;
+      width: 29px;
+      height: 29px;
+      margin-bottom: 8px;
+      border-radius: 50%;
+      background: var(--marigold);
+      color: var(--ink);
+      font: 12px Georgia, serif;
+    }
+    .join-step:nth-child(2) .step-no { background: #c9d2c0; }
+    .join-step:nth-child(3) .step-no { background: #e3b7a2; }
+    .join-step h3 {
+      margin: 0 0 5px;
+      font-size: 18px;
+      font-weight: normal;
+    }
+    .join-step p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
     }
 
     .guidelines {
-      max-width: 700px;
-      margin: 0 auto;
-      padding: 0;
+      margin: 24px 0;
+      padding: 21px 25px;
+      background: rgba(255,253,247,.65);
+      border: 1px solid var(--line);
       list-style: none;
     }
-
     .guidelines li {
       position: relative;
-      padding: 13px 10px 13px 30px;
+      padding: 8px 5px 8px 26px;
       border-bottom: 1px dotted var(--line);
+      font-size: 14px;
     }
-
+    .guidelines li:last-child { border-bottom: 0; }
     .guidelines li::before {
       content: "✳";
       position: absolute;
-      left: 3px;
-      color: var(--olive);
+      left: 2px;
+      color: var(--terracotta);
     }
 
     .application-note {
-      max-width: 700px;
-      margin: 45px auto 0;
-      padding: 30px 35px;
-      background: var(--white);
-      border: 1px solid var(--line);
-      border-left: 3px solid var(--olive);
+      margin: 25px 0 0;
+      padding: 23px 25px;
+      background: #e9eee6;
+      border: 1px solid #c9d2c0;
+      border-left: 4px solid var(--olive);
     }
-
     .application-note h3 {
-      margin: 0 0 15px;
-      font-size: 23px;
+      margin: 0 0 8px;
+      font-size: 21px;
       font-weight: normal;
     }
-
-    .application-note p:last-child {
-      margin-bottom: 0;
+    .application-note p {
+      margin: 8px 0;
+      font-size: 14px;
     }
 
-    .application-button {
-      text-align: center;
-      margin-top: 28px;
+    .widget-panel {
+      max-width: 790px;
+      margin: 0 auto;
+      padding: clamp(22px, 4vw, 36px);
+      background: var(--card);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
     }
-
     .badge-sample {
-      max-width: 340px;
-      margin: 30px auto;
-      padding: 22px;
+      max-width: 370px;
+      margin: 0 auto 24px;
+      padding: 20px;
+      background: var(--butter);
+      border: 1px solid #dfc982;
       text-align: center;
-      background: var(--white);
-      border: 1px dashed var(--olive);
     }
-
     .badge-sample strong {
       display: block;
       font-size: 21px;
       font-weight: normal;
     }
-
     .badge-sample span {
       display: block;
-      margin-top: 5px;
+      margin-top: 4px;
+      color: #6b5b3d;
+      font: 9px Arial, sans-serif;
+      letter-spacing: 1.1px;
+    }
+    .widget-panel h3 {
+      margin: 23px 0 7px;
+      font-size: 21px;
+      font-weight: normal;
+    }
+    .widget-panel p {
+      margin: 8px 0 14px;
       color: var(--muted);
-      font-family: Arial, sans-serif;
-      font-size: 10px;
-      letter-spacing: 1px;
+      font-size: 14px;
     }
-
-    .code-note {
-      max-width: 650px;
-      margin: 20px auto 0;
+    .code-box {
+      position: relative;
+      margin-top: 15px;
       padding: 18px;
-      background: var(--paper-dark);
+      background: #eee7d9;
+      border: 1px solid var(--line);
+    }
+    .code-box pre {
+      margin: 0;
+      padding-right: 8px;
+      overflow-x: auto;
+      white-space: pre-wrap;
       overflow-wrap: anywhere;
+      color: #4c4439;
+      font: 12px/1.65 "Courier New", monospace;
+    }
+    .copy-row {
+      display: flex;
+      justify-content: flex-end;
+      margin-top: 12px;
+    }
+    .copy-status {
+      min-height: 20px;
+      margin-top: 7px;
+      color: var(--olive-dark);
+      font: 11px Arial, sans-serif;
+      text-align: right;
+    }
+    .install-note {
+      margin-top: 20px;
+      padding: 16px 19px;
+      background: #f6edcf;
+      border-left: 3px solid var(--marigold);
+      color: #5e503a;
+      font-size: 13px;
     }
 
-    .code-note pre {
-      margin: 0;
-      white-space: pre-wrap;
-      font-size: 12px;
-      line-height: 1.6;
+    .pullquote {
+      margin: 28px 0;
+      padding: 19px 25px;
+      border-left: 3px solid var(--marigold);
+      color: var(--olive-dark);
+      font-size: 23px;
+      font-style: italic;
+      line-height: 1.45;
     }
 
     .closing {
-      padding: 55px 20px;
+      padding: 58px 20px;
       text-align: center;
     }
-
+    .closing h2 {
+      margin: 8px 0;
+      font-size: 31px;
+      font-weight: normal;
+    }
     .closing p {
       color: var(--muted);
       font-style: italic;
     }
 
     footer {
-      padding: 25px 10px 35px;
+      padding: 24px 10px 35px;
       border-top: 1px solid var(--line);
-      text-align: center;
       color: var(--muted);
-      font-family: Arial, sans-serif;
-      font-size: 10px;
-      letter-spacing: 1px;
+      text-align: center;
+      font: 10px/1.8 Arial, sans-serif;
+      letter-spacing: .8px;
+    }
+    footer p { margin: 5px 0; }
+    footer a { color: var(--olive-dark); }
+
+    @media (max-width: 700px) {
+      .page { width: calc(100% - 28px); }
+      header { padding-top: 30px; }
+      nav { gap: 7px 15px; padding: 12px 7px; font-size: 9px; }
+      .quick-guide { grid-template-columns: 1fr; gap: 9px; }
+      .quick-card { padding: 14px; }
+      .quick-card p { max-width: 340px; margin: 0 auto; }
+      section { padding: 48px 0; }
+      .member-grid { grid-template-columns: 1fr; }
+      .directory-tools { align-items: stretch; flex-direction: column; }
+      .search-wrap { width: 100%; }
+      .join-steps { grid-template-columns: 1fr; }
+      .hero::before { left: 10px; top: 10px; }
+      .hero::after { right: 10px; bottom: 8px; }
     }
 
-    footer a {
-      color: var(--olive-dark);
-    }
-
-    @media (max-width: 650px) {
-      .page {
-        width: calc(100% - 30px);
-      }
-
-      header {
-        padding-top: 35px;
-      }
-
-      nav {
-        gap: 12px 18px;
-      }
-
-      .hero {
-        padding: 50px 8px;
-      }
-
-      section {
-        padding: 48px 0;
-      }
-
-      .member-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .journal-note {
-        padding: 25px;
-      }
-
-      .application-note {
-        padding: 25px;
-      }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
     }
   </style>
 </head>
-
 <body>
-  <div class="top-note">
-    An independent web project · Est. 2026
-  </div>
+  <div class="top-note">An independent web project · Est. 2026</div>
 
   <div class="page">
-
     <header>
-      <div class="ornament">✳ ❧ ✳</div>
-
+      <div class="ornament" aria-hidden="true">✳ ❧ ✳</div>
       <h1 class="site-title">We-bring Ordinary Wonder</h1>
-
-      <p class="site-subtitle">
-        A little circle of independent places on the internet.
-      </p>
-
-      <nav>
-        <a href="#home">Home</a>
-        <a href="#directory">Directory</a>
-        <a href="#about">About</a>
-        <a href="#join">Join the Ring</a>
-        <a href="#badge">Member Badge</a>
-      </nav>
+      <p class="site-subtitle">A little circle of independent places on the internet.</p>
     </header>
 
-    <main>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#directory">Explore Members</a>
+      <a href="#join">How to Join</a>
+      <a href="#widget">Get the Widget</a>
+      <a href="#about">About</a>
+    </nav>
 
-      <!-- HOME -->
+    <main>
       <div class="hero" id="home">
         <div class="eyebrow">A gathering of independent websites</div>
-
         <h2>The internet is a place to wander.</h2>
-
         <p>
-          A collection of personal blogs, creative journals,
-          and thoughtfully tended corners of the web.
-          A small circle for those who still enjoy discovering
+          A collection of personal blogs, creative journals, and thoughtfully tended
+          corners of the web. A small circle for those who still enjoy discovering
           the worlds that other people make.
         </p>
-
-        <div class="hero-links">
+        <div class="actions">
           <a class="button" href="#directory">Explore the Directory</a>
-          <a class="button button-outline" href="#join">Join the Circle</a>
+          <a class="button button-light" href="#join">Find Out How to Join</a>
         </div>
       </div>
 
-      <!-- DIRECTORY -->
+      <div class="quick-guide" aria-label="Quick links">
+        <article class="quick-card">
+          <span class="number">01 · WANDER</span>
+          <h3>Explore the Ring</h3>
+          <p>Meet the independent websites that make up our little circle.</p>
+          <a href="#directory">Browse members →</a>
+        </article>
+        <article class="quick-card">
+          <span class="number">02 · BELONG</span>
+          <h3>Join the Circle</h3>
+          <p>Read the guidelines and introduce us to your corner of the internet.</p>
+          <a href="#join">Membership details →</a>
+        </article>
+        <article class="quick-card">
+          <span class="number">03 · CONNECT</span>
+          <h3>Get the Widget</h3>
+          <p>Install the navigation badge and let visitors wander between sites.</p>
+          <a href="#widget">Installation guide →</a>
+        </article>
+      </div>
+
       <section id="directory">
         <div class="section-heading">
-          <div class="eyebrow">The collection</div>
+          <span class="section-kicker">The collection</span>
           <h2>The Directory</h2>
           <p>Independent places, gathered in one little circle.</p>
         </div>
 
-        <p class="directory-intro">
-          Browse the websites that make up We-bring Ordinary Wonder.
-        </p>
-
-        <div class="member-grid" id="member-list">
-          <div class="empty-message">
-            Gathering the members of the circle...
+        <div class="stats">
+          <div class="stat">
+            <strong id="member-count">—</strong>
+            <span>Active members</span>
           </div>
+          <div class="stat">
+            <strong>2026</strong>
+            <span>Established</span>
+          </div>
+        </div>
+
+        <div class="directory-tools">
+          <p>Browse the websites that make up We-bring Ordinary Wonder.</p>
+          <label class="search-wrap">
+            <span class="eyebrow" style="display:block;margin-bottom:5px;">Find a member</span>
+            <input id="member-search" type="search" placeholder="Search blog names..." aria-label="Search member blogs">
+          </label>
+        </div>
+
+        <div class="member-grid" id="member-list" aria-live="polite">
+          <div class="empty-message">Gathering the members of the circle...</div>
         </div>
       </section>
 
-      <!-- ABOUT -->
-      <section id="about">
-        <div class="section-heading">
-          <div class="eyebrow">A note on the project</div>
-          <h2>About the Webring</h2>
-          <p>A little corner of the independent internet.</p>
-        </div>
-
-        <div class="about-content">
-          <p>
-            There is something lovely about finding a website
-            by accident. Following a link from one person's
-            little corner of the internet to another, discovering
-            a new writer, a collection of photographs, a creative
-            project, or a life entirely different from your own.
-          </p>
-
-          <p>
-            We-bring Ordinary Wonder is a small effort to keep
-            that kind of wandering alive.
-          </p>
-
-          <div class="pullquote">
-            Not everything needs to be optimized, monetized,
-            or made for an audience. Some things can simply
-            exist because someone cared enough to make them.
-          </div>
-
-          <p>
-            This webring brings together independent blogs,
-            personal websites, creative journals, and other
-            thoughtfully made spaces. It is a place for people
-            who enjoy writing, collecting, making, documenting,
-            learning, and sharing a little of their world.
-          </p>
-
-          <p>
-            Membership is curated with care. We hope to create
-            a welcoming collection of websites that value
-            individuality, creativity, and the simple pleasure
-            of making something of one's own.
-          </p>
-
-          <p>
-            A small circle, always growing.
-          </p>
-        </div>
-      </section>
-
-      <!-- JOIN THE RING -->
       <section id="join">
         <div class="section-heading">
-          <div class="eyebrow">Become a member</div>
-          <h2>Join the Ring</h2>
+          <span class="section-kicker">Become a member</span>
+          <h2>How to Join</h2>
           <p>There is room for another little corner of the web.</p>
         </div>
 
-        <div class="about-content">
+        <div class="content-narrow">
           <p>
-            We welcome independent bloggers, personal website
-            owners, writers, artists, and creative people who
-            enjoy having a little place of their own on the
-            internet.
+            We welcome independent bloggers, personal website owners, writers,
+            artists, and creative people who enjoy having a little place of their
+            own on the internet. We are interested in the person and thought
+            behind a website, not the size of its audience.
           </p>
 
-          <p>
-            We are interested in the person and thought behind
-            a website, not the size of its audience.
-          </p>
+          <div class="join-steps">
+            <article class="join-step">
+              <span class="step-no">1</span>
+              <h3>Read the guidelines</h3>
+              <p>Make sure your website is a good fit for the spirit of the ring.</p>
+            </article>
+            <article class="join-step">
+              <span class="step-no">2</span>
+              <h3>Send an application</h3>
+              <p>Tell us a little about your website using the application form.</p>
+            </article>
+            <article class="join-step">
+              <span class="step-no">3</span>
+              <h3>Install the widget</h3>
+              <p>Add the navigation widget so visitors can travel around the ring.</p>
+            </article>
+          </div>
 
-          <p><strong>Our membership guidelines:</strong></p>
-
+          <h3 style="font-size:22px;font-weight:normal;margin:30px 0 8px;">Membership guidelines</h3>
           <ul class="guidelines">
             <li>You should own and maintain an independent website or blog.</li>
             <li>Your website should have original content or a clear creative purpose.</li>
@@ -582,193 +717,220 @@
             <li>Websites containing illegal, hateful, or harmful content will not be accepted.</li>
           </ul>
 
-          <p style="margin-top:30px;">
-            Membership is reviewed individually. If you'd like
-            to become part of We-bring Ordinary Wonder, we'd
-            love to hear from you. Please complete the application
-            below to introduce your website and request a place
-            in the directory.
+          <p>
+            Membership is reviewed individually. If you'd like to become part of
+            We-bring Ordinary Wonder, please complete the application below to
+            introduce your website and request a place in the directory.
           </p>
 
-          <div class="application-button">
-            <a
-              class="button"
-              href="https://docs.google.com/forms/d/e/1FAIpQLSfkh0joojneZ7sdYzxf1nq6wl2ociFQw1AStzkR4mvw7BluIg/viewform?usp=dialog"
-              target="_blank"
-              rel="noopener noreferrer">
-              Apply to Join the Ring →
-            </a>
+          <div class="actions" style="justify-content:flex-start;margin-top:18px;">
+            <a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSfkh0joojneZ7sdYzxf1nq6wl2ociFQw1AStzkR4mvw7BluIg/viewform?usp=dialog" target="_blank" rel="noopener noreferrer">Apply to Join the Ring ↗</a>
           </div>
 
           <div class="application-note">
-            <h3>After Applying</h3>
-
+            <h3>What happens after you apply?</h3>
             <p>
-              Once you've submitted your application, please
-              install the We-bring Ordinary Wonder navigation
-              widget on your website. This is a required part
-              of membership.
+              Once you've submitted your application, please install the
+              We-bring Ordinary Wonder navigation widget on your website.
+              You can find the code and instructions in the <a href="#widget">Get the Widget</a> section.
             </p>
-
             <p>
-              You can find the installation code and instructions
-              in the Member Badge section of this page. Copy the
-              code provided there and add it to an HTML gadget
-              or suitable custom HTML area on your website.
+              Once your application has been reviewed and your widget installation
+              has been confirmed, your website will be added to the directory.
             </p>
-
-            <p>
-              Once your application has been reviewed and your
-              widget installation has been confirmed, your
-              website will be added to the directory.
-            </p>
-
-            <p>
-              <em>
-                Please note: submitting an application alone
-                does not guarantee a place in the directory.
-                Both application approval and widget installation
-                are required.
-              </em>
-            </p>
+            <p><em>Submitting an application alone does not guarantee a place in the directory. Both application approval and widget installation are required.</em></p>
           </div>
         </div>
       </section>
-
-      <!-- MEMBER BADGE -->
-      <section id="badge">
+            <section id="widget">
         <div class="section-heading">
-          <div class="eyebrow">For participating websites</div>
-          <h2>The Member Badge</h2>
-          <p>A little mark of membership.</p>
+          <span class="section-kicker">For participating websites</span>
+          <h2>The Member Widget</h2>
+          <p>A little mark of membership, and a way to keep wandering.</p>
         </div>
 
-        <p class="directory-intro">
-          Members are invited to display the webring on their
-          own websites so visitors can wander from one member
-          to another.
-        </p>
+        <div class="widget-panel">
+          <div class="badge-sample">
+            <strong>We-bring Ordinary Wonder</strong>
+            <span>A LITTLE CIRCLE OF INDEPENDENT WEBSITES</span>
+            <span>✳ EST. 2026 ✳</span>
+          </div>
 
-        <div class="badge-sample">
-          <strong>We-bring Ordinary Wonder</strong>
-          <span>A LITTLE CIRCLE OF INDEPENDENT WEBSITES</span>
-          <span>✳ EST. 2026 ✳</span>
-        </div>
+          <div class="content-narrow">
+            <p>
+              Members display the webring widget on their own websites.
+              It gives visitors a way to travel from one member to another,
+              discovering new blogs along the way.
+            </p>
 
-        <div class="about-content">
-          <p>
-            The navigation widget can be installed on Blogger
-            or another website that supports custom HTML.
-          </p>
-        </div>
+            <h3>What do the links do?</h3>
+            <p>
+              <strong>Previous</strong> takes visitors to the previous website in the ring.
+              <strong>Next</strong> takes visitors to the next website.
+              <strong>Random</strong> sends them to a member chosen at random.
+              The directory remains available whenever someone wants to browse the full circle.
+            </p>
 
-        <div class="code-note">
-          <pre>&lt;div data-webring&gt;&lt;/div&gt;
+            <h3>Copy the installation code</h3>
+            <p>Copy the code below and add it to an HTML gadget or suitable custom HTML area on your website.</p>
+          </div>
 
+          <div class="code-box">
+            <pre id="widget-code">&lt;div data-webring&gt;&lt;/div&gt;
 &lt;script
   src="https://ruyelsordinarywonder.github.io/we-bring-ordinary-wonder/webring.js"
   defer&gt;
 &lt;/script&gt;</pre>
-        </div>
+            <div class="copy-row">
+              <button class="button" id="copy-code" type="button">Copy Widget Code</button>
+            </div>
+            <div class="copy-status" id="copy-status" role="status" aria-live="polite"></div>
+          </div>
 
-        <p class="directory-intro" style="margin-top:20px;">
-          Copy the code above and add it to an HTML gadget
-          or suitable custom HTML area on your website.
-        </p>
+          <div class="install-note">
+            <strong>Using Blogger?</strong><br>
+            Open your Blogger dashboard, go to <strong>Layout → Add a Gadget → HTML/JavaScript</strong>,
+            paste the copied code, and save. You can place the widget wherever you'd like it to appear.
+          </div>
+        </div>
       </section>
 
-      <!-- CLOSING -->
+      <section id="about">
+        <div class="section-heading">
+          <span class="section-kicker">A note on the project</span>
+          <h2>About the Webring</h2>
+          <p>A little corner of the independent internet.</p>
+        </div>
+
+        <div class="content-narrow">
+          <p>
+            There is something lovely about finding a website by accident.
+            Following a link from one person's little corner of the internet
+            to another, discovering a new writer, a collection of photographs,
+            a creative project, or a life entirely different from your own.
+          </p>
+          <p>We-bring Ordinary Wonder is a small effort to keep that kind of wandering alive.</p>
+
+          <div class="pullquote">
+            Not everything needs to be optimized, monetized, or made for an audience.
+            Some things can simply exist because someone cared enough to make them.
+          </div>
+
+          <p>
+            This webring brings together independent blogs, personal websites,
+            creative journals, and other thoughtfully made spaces. It is a place
+            for people who enjoy writing, collecting, making, documenting,
+            learning, and sharing a little of their world.
+          </p>
+          <p>
+            Membership is curated with care. We hope to create a welcoming
+            collection of websites that value individuality, creativity,
+            and the simple pleasure of making something of one's own.
+          </p>
+          <p>A small circle, always growing.</p>
+        </div>
+      </section>
+
       <div class="closing">
-        <div class="ornament">✳ ❧ ✳</div>
-
-        <h2 style="font-weight:normal; font-size:30px;">
-          Thank you for wandering.
-        </h2>
-
-        <p>
-          The best discoveries are often made along the way.
-        </p>
+        <div class="ornament" aria-hidden="true">✳ ❧ ✳</div>
+        <h2>Thank you for wandering.</h2>
+        <p>The best discoveries are often made along the way.</p>
+        <a href="#home">Return to the beginning ↑</a>
       </div>
-
     </main>
 
     <footer>
       <p>WE-BRING ORDINARY WONDER · AN INDEPENDENT WEB PROJECT</p>
-
-      <p>
-        A project by
-        <a href="https://ruyels.blogspot.com/">Ordinary Wonder Co.</a>
-      </p>
-
+      <p>A project by <a href="https://ruyels.blogspot.com/">Ordinary Wonder Co.</a></p>
       <p>Made with care, for the love of the independent web.</p>
     </footer>
-
   </div>
+    <script>
+    let allMembers = [];
 
-  <!-- AUTOMATIC MEMBER DIRECTORY -->
-  <script>
+    function renderMembers(members) {
+      const list = document.getElementById("member-list");
+      list.innerHTML = "";
+
+      if (!members.length) {
+        list.innerHTML = '<div class="empty-message">No members match that search. Try another name.</div>';
+        return;
+      }
+
+      members.forEach((member) => {
+        const card = document.createElement("article");
+        card.className = "member-card";
+
+        const number = document.createElement("div");
+        number.className = "member-number";
+        number.textContent = "MEMBER No. " + String(allMembers.indexOf(member) + 1).padStart(2, "0");
+
+        const title = document.createElement("h3");
+        title.textContent = member.name;
+
+        const note = document.createElement("p");
+        note.textContent = "An independent corner of the internet.";
+
+        const link = document.createElement("a");
+        link.href = member.url;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = "Visit website →";
+
+        card.append(number, title, note, link);
+        list.appendChild(card);
+      });
+    }
+
     async function loadMembers() {
       const list = document.getElementById("member-list");
-
       try {
-        const response = await fetch(
-          "./members.json?v=" + Date.now(),
-          { cache: "no-store" }
-        );
-
-        if (!response.ok) {
-          throw new Error("Could not load the member list.");
-        }
+        const response = await fetch("./members.json?v=" + Date.now(), { cache: "no-store" });
+        if (!response.ok) throw new Error("Could not load the member list.");
 
         const data = await response.json();
+        allMembers = (data.members || []).filter(member => member.status === "active");
 
-        const members = (data.members || []).filter(
-          member => member.status === "active"
-        );
-
-        list.innerHTML = "";
-
-        if (members.length === 0) {
-          list.innerHTML =
-            '<div class="empty-message">The circle is taking shape. More blogs coming soon.</div>';
-          return;
-        }
-
-        members.forEach((member, index) => {
-          const card = document.createElement("article");
-          card.className = "member-card";
-
-          const number = document.createElement("div");
-          number.className = "member-number";
-          number.textContent =
-            "MEMBER No. " + String(index + 1).padStart(2, "0");
-
-          const title = document.createElement("h3");
-          title.textContent = member.name;
-
-          const note = document.createElement("p");
-          note.textContent = "An independent corner of the internet.";
-
-          const link = document.createElement("a");
-          link.href = member.url;
-          link.target = "_blank";
-          link.rel = "noopener noreferrer";
-          link.textContent = "Visit website →";
-
-          card.append(number, title, note, link);
-          list.appendChild(card);
-        });
-
+        document.getElementById("member-count").textContent = allMembers.length;
+        renderMembers(allMembers);
       } catch (error) {
-        list.innerHTML =
-          '<div class="empty-message">The directory is resting for a moment. Please try again shortly.</div>';
-
+        list.innerHTML = '<div class="empty-message">The directory is resting for a moment. Please try again shortly.</div>';
+        document.getElementById("member-count").textContent = "—";
         console.error(error);
       }
     }
 
+    document.getElementById("member-search").addEventListener("input", function () {
+      const query = this.value.trim().toLowerCase();
+      const filtered = allMembers.filter(member =>
+        String(member.name || "").toLowerCase().includes(query)
+      );
+      renderMembers(filtered);
+    });
+
+    document.getElementById("copy-code").addEventListener("click", async function () {
+      const code = '<div data-webring></div>\n<script\n  src="https://ruyelsordinarywonder.github.io/we-bring-ordinary-wonder/webring.js"\n  defer>\n</script>';
+      const status = document.getElementById("copy-status");
+
+      try {
+        await navigator.clipboard.writeText(code);
+        status.textContent = "Widget code copied. Ready to paste!";
+      } catch (error) {
+        const helper = document.createElement("textarea");
+        helper.value = code;
+        helper.style.position = "fixed";
+        helper.style.opacity = "0";
+        document.body.appendChild(helper);
+        helper.select();
+        const copied = document.execCommand("copy");
+        helper.remove();
+        status.textContent = copied
+          ? "Widget code copied. Ready to paste!"
+          : "Please select and copy the code above.";
+      }
+    });
+
     loadMembers();
   </script>
-
 </body>
 </html>
