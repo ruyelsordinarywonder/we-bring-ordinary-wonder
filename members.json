@@ -1,3 +1,4 @@
+
 {
   "name": "We-bring Ordinary Wonder",
   "version": 1,
@@ -55,6 +56,54 @@
       "name": "En-folded",
       "url": "https://en-folded.blogspot.com/",
       "status": "active"
+    },
+    {
+      "id": "indra-ocean",
+      "name": "Indra Ocean",
+      "url": "https://indraocean.blogspot.com/",
+      "status": "pending"
+    },
+    {
+      "id": "keihas-notes",
+      "name": "Keiha's Notes",
+      "url": "https://keihasnotes.blogspot.com/",
+      "status": "pending"
+    },
+    {
+      "id": "aliviagr",
+      "name": "Alivia",
+      "url": "https://aliviagr.blogspot.com/",
+      "status": "pending"
+    },
+    {
+      "id": "my-stardust-diary",
+      "name": "My Stardust Diary",
+      "url": "https://mystardustdiary.blogspot.com/",
+      "status": "pending"
+    },
+    {
+      "id": "fangirls-club",
+      "name": "Fangirls Club",
+      "url": "https://fangirlsclub.blogspot.com/",
+      "status": "pending"
+    },
+    {
+      "id": "the-fawn-edit",
+      "name": "FAWN",
+      "url": "https://thefawnedit.blogspot.com/",
+      "status": "active"
+    },
+    {
+      "id": "finding-joyful-mornings",
+      "name": "Finding Joy",
+      "url": "https://findingjoyfulmornings.blogspot.com/",
+      "status": "pending"
+    },
+    {
+      "id": "cheesecakes-diary",
+      "name": "Cheesecake's diary",
+      "url": "https://mysecretdearvalentine.blogspot.com/",
+      "status": "pending"
     }
   ]
 }
