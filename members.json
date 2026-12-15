@@ -112,15 +112,17 @@
       "status": "active"
     },
     {
-  "id": "jayla-raye",
-  "name": "Jayla Raye",
-  "url": "https://jaylaraye.blogspot.com/",
-  "status": "active"
-},
-{
-  "id": "marys-blog",
-  "name": "Mary's Bog",
-  "url": "https://crackmycrackerlikeasantahat.blogspot.com/",
-  "status": "active"
-}
+      "id": "jayla-raye",
+      "name": "Jayla Raye",
+      "url": "https://jaylaraye.blogspot.com/",
+      "status": "active"
+    },
+    {
+      "id": "marys-blog",
+      "name": "Mary's Bog",
+      "url": "https://crackmycrackerlikeasantahat.blogspot.com/",
+      "status": "active"
+    }
   ]
+}
+
