@@ -124,5 +124,17 @@
       "status": "active"
     }
   ]
+}, 
+{
+  "id": "desiringly",
+  "name": "desiringly",
+  "url": "https://desiringly.blogspot.com/",
+  "status": "active"
+},
+{
+  "id": "the-archieve-of-katrina-n",
+  "name": "The Archieve of Katrina N.",
+  "url": "https://theartchiveofkn.blogspot.com/",
+  "status": "pending"
 }
 
