@@ -1,4 +1,5 @@
 
+
 {
   "name": "We-bring Ordinary Wonder",
   "version": 1,
@@ -121,18 +122,19 @@
       "id": "marys-blog",
       "name": "Mary's Bog",
       "url": "https://crackmycrackerlikeasantahat.blogspot.com/",
+      "status": "pending"
+    },
+    {
+      "id": "desiringly",
+      "name": "desiringly",
+      "url": "https://desiringly.blogspot.com/",
       "status": "active"
-}, 
-{
-  "id": "desiringly",
-  "name": "desiringly",
-  "url": "https://desiringly.blogspot.com/",
-  "status": "active"
-},
-{
-  "id": "the-archieve-of-katrina-n",
-  "name": "The Archieve of Katrina N.",
-  "url": "https://theartchiveofkn.blogspot.com/",
-  "status": "pending"
-}
+    },
+    {
+      "id": "the-archieve-of-katrina-n",
+      "name": "The Archieve of Katrina N.",
+      "url": "https://theartchiveofkn.blogspot.com/",
+      "status": "pending"
+    }
   ]
+}
