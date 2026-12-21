@@ -1,3 +1,4 @@
+
 {
   "name": "We-bring Ordinary Wonder",
   "version": 1,
@@ -46,9 +47,9 @@
     },
     {
       "id": "wmmya",
-      "name": "Fairytopia",
+      "name": "WMMYA",
       "url": "https://wmmya.blogspot.com/",
-      "status": "active"
+      "status": "pending"
     },
     {
       "id": "en-folded",
@@ -105,34 +106,34 @@
       "status": "pending"
     },
     {
-      "id": "diari-duna-anima-perduda",
-      "name": "Diari d'una ànima perduda",
-      "url": "https://diaridunanimaperduda.blogspot.com/",
-      "status": "active"
-    },
-    {
-      "id": "jayla-raye",
-      "name": "Jayla Raye",
-      "url": "https://jaylaraye.blogspot.com/",
-      "status": "active"
-    },
-    {
-      "id": "marys-blog",
-      "name": "Mary's Bog",
-      "url": "https://crackmycrackerlikeasantahat.blogspot.com/",
+      "id": "mybinniesforever",
+      "name": "♡ + Mi = so happy",
+      "url": "https://mybinniesforever.blogspot.com/",
       "status": "pending"
     },
     {
-      "id": "desiringly",
-      "name": "desiringly",
-      "url": "https://desiringly.blogspot.com/",
+      "id": "roses-and-nicotine",
+      "name": "roses & nicotine",
+      "url": "https://bratwiththemostcake.blogspot.com/",
+      "status": "pending"
+    },
+    {
+      "id": "dyaspace",
+      "name": "DyaSpace",
+      "url": "https://dyaspace.blogspot.com/",
+      "status": "pending"
+    },
+    {
+      "id": "emoglobina",
+      "name": "Emo(globina)",
+      "url": "https://emoglobina5.blogspot.com/",
       "status": "active"
     },
     {
-      "id": "the-archieve-of-katrina-n",
-      "name": "The Archieve of Katrina N.",
-      "url": "https://theartchiveofkn.blogspot.com/",
-      "status": "active"
+      "id": "eternal-static-of-the-restless-mind",
+      "name": "eternal static of the restless mind",
+      "url": "https://braindumpseries.blogspot.com/",
+      "status": "pending"
     }
   ]
 }
